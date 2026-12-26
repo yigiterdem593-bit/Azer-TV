@@ -135,3 +135,49 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 
 #EXTINF:-1 tvg-id="ASpor.tr@SD" group-title="Türkiye",A Spor
 https://tgn.bozztv.com/dvrfl05/gin-aspor/tracks-v1a1/mono.m3u8
+# ===== YENİ TÜRKİYƏ KANALLARI =====
+
+#EXTINF:-1 tvg-id="TRT1.tr@SD" group-title="Türkiye",TRT 1
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="KanalD.tr@SD" group-title="Türkiye",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald_720p.m3u8?&sid=914hu1h8rea7&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
+
+#EXTINF:-1 tvg-id="StarTV.tr@SD" group-title="Türkiye",Star TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+
+#EXTINF:-1 tvg-id="TV8.tr@SD" group-title="Türkiye",TV8
+https://tv8.daioncdn.net/tv8/tv8_720p.m3u8?&sid=914hu5diecr3&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+
+#EXTINF:-1 tvg-id="Kanal7.tr@SD" group-title="Türkiye",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7_720p.m3u8
+
+#EXTINF:-1 tvg-id="BeyazTV.tr@SD" group-title="Türkiye",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
+
+#EXTINF:-1 tvg-id="TRTHaber.tr@SD" group-title="Türkiye",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="NTV.tr@SD" group-title="Türkiye",NTV
+https://dogus.daioncdn.net/ntv/ntv_720p.m3u8?&sid=914huei5xczv&app=c68bddbe-3dbf-49f7-892a-93de5ae37f1f&ce=2
+
+#EXTINF:-1 tvg-id="Haberturk.tr@SD" group-title="Türkiye",Habertürk
+https://ciner.daioncdn.net/haberturktv/haberturktv_720p.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
+
+#EXTINF:-1 tvg-id="HalkTV.tr@SD" group-title="Türkiye",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
+
+#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" group-title="Türkiye",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+
+#EXTINF:-1 tvg-id="Benguturk.tr@SD" group-title="Türkiye",Bengütürk
+https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8
+
+#EXTINF:-1 tvg-id="BloombergHT.tr@SD" group-title="Türkiye",Bloomberg HT
+https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8
+
+#EXTINF:-1 tvg-id="TRT2.tr@SD" group-title="Türkiye",TRT 2
+https://tv-trt2.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="TRTMuzik.tr@SD" group-title="Türkiye",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
