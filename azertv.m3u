@@ -181,3 +181,5 @@ https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 
 #EXTINF:-1 tvg-id="TRTMuzik.tr@SD" group-title="Türkiye",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ARBGunes.az@SD" group-title="Azərbaycan",ARB Günəş
+http://streams.livetv.az/azerbaijan/gunes/playlist.m3u8
