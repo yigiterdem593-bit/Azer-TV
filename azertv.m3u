@@ -204,3 +204,5 @@ https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="KayiTV.tr@SD" tvg-logo="https://www.kayitv.tv/assets/kayi-tv-logo.png" group-title="General",Kayi TV (1080p)
 https://mediaserver1.castpi
+#EXTINF:-1 tvg-id="AzadTV.az@SD" tvg-name="ATV Azərbaycan" tvg-logo="https://i.imgur.com/rDYSoRL.png" group-title="AZ | AZƏRBAYCAN",ATV Azərbaycan
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
